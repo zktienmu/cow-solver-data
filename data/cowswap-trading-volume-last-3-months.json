@@ -1,0 +1,99 @@
+{
+  "report": "CoW Swap Trading Volume - Last 3 Months Research",
+  "source_dashboard": "https://dune.com/cowprotocol/cowswap",
+  "generated": "2026-03-03",
+  "note": "Dune dashboard requires JavaScript rendering; data compiled from multiple public sources including web searches, CoW DAO reports, and analytics platforms.",
+
+  "data_availability": {
+    "status": "partial",
+    "reason": "Dune.com returns 403 for direct API/web fetch. DefiLlama and Token Terminal APIs also blocked. Data below is compiled from CoW DAO official publications, news articles, and analytics summaries.",
+    "recommended_sources_for_exact_data": [
+      "https://dune.com/cowprotocol/cowswap",
+      "https://defillama.com/protocol/cowswap",
+      "https://tokenterminal.com/explorer/projects/cow-protocol/metrics/trading-volume"
+    ]
+  },
+
+  "annual_context_2025": {
+    "total_annual_volume_usd": 87000000000,
+    "total_annual_volume_display": "$87B",
+    "comparison_2024_usd": 40200000000,
+    "yoy_growth": "116%",
+    "source": "https://cow.fi/learn/cow-dao-2025-in-review"
+  },
+
+  "monthly_volume_estimates": {
+    "2025-07": {
+      "volume_usd": 9000000000,
+      "volume_display": "$9B+",
+      "note": "All-time high monthly volume, first time breaking $9B",
+      "market_share_dex_aggregation": "34.3%",
+      "source": "CoW DAO official announcement"
+    },
+    "2025-Q4_average": {
+      "volume_usd_estimate": "10000000000+",
+      "volume_display": "$10B+/month (Ethereum only)",
+      "note": "Volume on new chains grew to ~30% of total activity by Q4 2025. Total including all chains estimated higher.",
+      "source": "CoW DAO updates, CoinMarketCap AI analysis"
+    },
+    "2025-12": {
+      "volume_usd_estimate": "10000000000-12000000000",
+      "volume_display": "$10B-$12B (estimated)",
+      "note": "December saw launch on Linea + Aave integration for MEV-protected swaps. Likely strong volume month. CoW Swap went live on Linea in December 2025.",
+      "key_events": [
+        "CoW Swap launched on Linea",
+        "CoW solver network integrated into Aave.com",
+        "Continued multi-chain expansion (6 chains active)"
+      ],
+      "confidence": "medium - based on Q4 run-rate"
+    },
+    "2026-01": {
+      "volume_usd_estimate": "8600000000-12000000000",
+      "volume_display": "$8.6B-$12B (estimated)",
+      "note": "CoinGape reported average monthly volumes of ~$8.6B across six chains as of late January 2026. Grants program vote finalized Jan 15 2026.",
+      "key_events": [
+        "2026 Grants Program vote finalized (January 15, 2026)",
+        "Whale used CoW Swap for $600K UNI profit trade",
+        "Cross-chain swap enhancements planned for Q1 2026"
+      ],
+      "confidence": "medium - based on CoinGape report and trajectory"
+    },
+    "2026-02": {
+      "volume_usd_estimate": "8000000000-12000000000",
+      "volume_display": "$8B-$12B (estimated)",
+      "note": "No specific February 2026 data found. Estimate based on Q4 2025 run-rate and January 2026 data. COW token price dropped to $0.23 (from ~$0.39 in Q2 2025), which may correlate with broader market conditions affecting volume.",
+      "cow_token_price_usd": 0.23,
+      "cow_market_cap_usd": 127670000,
+      "confidence": "low - extrapolated from prior months"
+    }
+  },
+
+  "solver_volume_context": {
+    "note": "From yearly-revenue-2025.json in this repo - prod-Portus handled $8.98B of the $87B total in 2025",
+    "top_solvers_by_volume_2025": {
+      "prod-Rizzolver": "$26.18B",
+      "prod-Barter": "$19.25B",
+      "prod-Kipseli": "$9.47B",
+      "prod-Portus": "$8.98B",
+      "prod-Fractal": "$6.72B"
+    }
+  },
+
+  "market_position": {
+    "dex_aggregator_rank": "Top 2 (competing with 1inch)",
+    "market_share_peak": "34.3% (July 2025)",
+    "market_share_jan_2025": "26%",
+    "description": "Largest intents-based exchange in DeFi",
+    "active_chains": ["Ethereum", "Gnosis", "Base", "Arbitrum", "BNB Chain", "Linea", "Avalanche", "Polygon", "Lens Chain"]
+  },
+
+  "sources": [
+    {"name": "CoW DAO 2025 Year in Review", "url": "https://cow.fi/learn/cow-dao-2025-in-review"},
+    {"name": "Dune CoWSwap Dashboard", "url": "https://dune.com/cowprotocol/cowswap"},
+    {"name": "DefiLlama CoWSwap", "url": "https://defillama.com/protocol/cowswap"},
+    {"name": "Token Terminal CoW Protocol", "url": "https://tokenterminal.com/explorer/projects/cow-protocol/metrics/trading-volume"},
+    {"name": "CoinMarketCap CoW Protocol Updates", "url": "https://coinmarketcap.com/cmc-ai/cow-protocol/latest-updates/"},
+    {"name": "The Block - CoW Swap market share", "url": "https://www.theblock.co/post/343583/cow-swap-surges-to-26-market-share-challenging-1inch-for-dex-aggregator-dominance"},
+    {"name": "CoinGape - Top DEX Aggregators 2026", "url": "https://coingape.com/dex-aggregators/"}
+  ]
+}
